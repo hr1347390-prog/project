@@ -1,0 +1,518 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+}
+.nav_xa21{
+    display: flex;
+    justify-content: space-between;
+    align-items: center; 
+    padding: 5px 10px; 
+}
+
+.navMenu_rb32{
+    display: flex;
+}
+
+.logo_tr44 img{
+    max-width: 130px;
+    height: auto;
+}
+
+.navMenu_rb32 a{
+    padding: 15px 20px;
+    color: black;
+    transition: color 0.3s;
+    font-size: 20px;
+}
+
+.navIcon_gh55 a{
+    font-size: 20px;
+    margin-right: 20px;
+    color: black;
+}
+.hero_pl66{
+    background: url(./images/background-image.png);
+    height: 100vh;
+    background-size: cover;
+    display: grid;
+    align-items: center;
+    background-position: center;
+}
+
+.card_jk77 {
+    width: 420px;
+    background: #ffeede;
+    padding: 40px 35px;
+    border-radius: 12px;
+    margin-left: 700px;
+}
+
+.smallText_we88{
+    font-size: 14px;
+}
+
+.description_aa11{
+    font-size:14px;
+}
+
+.btn_cc33{
+    background:#a47a2e;
+    color:white;
+    padding:14px 26px;
+    border:none;
+    border-radius:6px;
+}
+
+/* RANGE SECTION */
+.rangeSection_dd44 {
+    text-align:center;
+}
+
+.subtitle_ee55{
+    color:#6d6d6d;
+}
+
+.rangeContainer_ff66{
+    width:90%;
+    margin:auto;
+    display:flex;
+    gap:20px;
+}
+
+.rangeBox_gg77{
+    flex:1;
+    border-radius:10px;
+    background:#fff;
+    transition:0.3s;
+}
+
+.active_hh88{
+    border:3px solid #d6a35f;
+}
+
+/* PRODUCTS */
+.productsSection_ii99{
+    width:90%;
+    margin:auto;
+    text-align:center;
+}
+
+.productsGrid_jj00{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+}
+
+.productCard_kk11{
+    background:#fff;
+    border-radius:10px;
+    overflow:hidden;
+    position:relative;
+}
+
+.badge_ll22{
+    position:absolute;
+    top:12px;
+    right:12px;
+    padding:6px 12px;
+    border-radius:20px;
+    color:white;
+}
+
+.sale_mm33{background:#ff5252;}
+.new_nn44{background:#26c281;}
+
+.desc_bb22{color:#666;}
+
+.darkOverlay_oo55{
+    position:relative;
+}
+
+.overlay_pp66{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.55);
+    opacity:0;
+    display:flex;
+    justify-content:center;
+    flex-direction:column;
+    align-items:center;
+}
+
+.darkOverlay_oo55:hover .overlay_pp66{
+    opacity:1;
+}
+
+.addBtn_qq77{
+    background:white;
+    padding:10px 20px;
+    border:none;
+}
+
+.actions_rr88{
+    color:white;
+    display:flex;
+    gap:15px;
+}
+.showMore_ss99{
+    margin-top:30px;
+    padding:12px 30px;
+    border:2px solid #d4a373;
+}
+
+/* HERO SECTION 2 */
+.heroSection_tt11{
+    padding:80px 80px;
+    display:flex;
+    justify-content:space-between;
+    align-items: center;
+}
+
+.textContent_uu22{
+    width:30%;
+    padding: 80px 10px;
+}
+
+.textContent_uu22 h1 {
+    font-size: 42px;
+    color: #222;
+    font-weight: 750;
+    margin-bottom: 15px;
+}
+
+.textContent_uu22 p {
+    color: #777;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.btn_cc33 {
+    background: #ecb717;
+    color: white;
+    padding: 13px 30px;
+    font-size: 18px;
+    border-radius: 4px;
+}
+.imageSlider_vv33{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+.slide_ww44 img{
+    width:100%;
+}
+
+.mainSlide_xx55{
+    width:350px;
+}
+
+.sideSlide_yy66{
+    width:260px;
+}
+
+.slideInfo_zz77{
+  
+    background:white;
+    padding:15px 20px;
+}
+
+.arrowBtn_ab23{
+    color:#b89d4f;
+}
+
+.dots_bc34{
+    position:absolute;
+    bottom:-30px;
+    left:50%;
+    transform:translateX(-50%);
+    display:flex;
+    gap:8px;
+}
+
+.dot_cd45{
+    height:10px;
+    width:10px;
+    border-radius:50%;
+    background:#ddd;
+}
+
+.dot_cd45.active_hh88{
+    background:#b89d4f;
+}
+
+/* GALLERY */
+.gallerySection_de56{
+    padding:60px;
+    text-align:center;
+}
+
+.title_ef67 h1{
+    font-size:36px;
+}
+
+.galleryGrid_fg78{
+    margin-top:40px;
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:10px;
+}
+
+.galleryImg1_gh89{
+    height:70vh;
+}
+
+.galleryImg_hi90{
+    width:100%;
+}
+
+/* FOOTER */
+.siteFooter_ij01{
+    border-top:1px solid #eee;
+    padding:30px;
+}
+
+.footerInner_jk12{
+    display:grid;
+    grid-template-columns:1fr 1fr 1fr 1fr;
+    gap:20px;
+}
+
+.footerCol_kl23 ul li a{
+    color:black;
+}
+
+.colTitle_tu23{
+    font-weight:600;
+}
+
+.note_pq78{
+    color:#777;
+}
+
+.subscribeForm_qr89{
+    display:flex;
+    gap:10px;
+}
+
+.divider_rs90{
+    height:1px;
+    background:#eee;
+    margin:20px 0;
+}
+
+.footerBottom_st12{
+    text-align:center;
+    color:#777;
+}
+/* MOBILE NAV (hidden icons + stacked menu) */
+@media (max-width: 768px){
+    .nav{
+        flex-wrap: wrap;
+        padding: 10px 20px;
+    }
+
+    .nav-menu{
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .nav-icon{
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        margin-top: 10px;
+    }
+}
+
+/* ================== HERO SECTION ================== */
+.hero{
+    background: url(./images/background-image.png) center/cover;
+    height: 100vh;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding-right: 5%;
+}
+
+.card {
+    width: 420px;
+    background: #ffeede;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* Tablet */
+@media (max-width: 992px){
+    .hero{
+        justify-content: center;
+        padding: 20px;
+        height: auto;
+        padding-top: 100px;
+        padding-bottom: 100px;
+    }
+
+    .card{
+        margin: 0;
+        width: 80%;
+        text-align: center;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px){
+    .card{
+        width: 95%;
+        padding: 25px;
+    }
+
+    .hero{
+        padding: 40px 10px;
+        height: auto;
+    }
+}
+
+/* ================== RANGE SECTION ================== */
+
+.range-container {
+    width: 90%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+@media (max-width: 768px){
+    .range-container{
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 480px){
+    .range-container{
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* ================== PRODUCTS GRID ================== */
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+@media (max-width: 992px){
+    .products-grid{
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 768px){
+    .products-grid{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px){
+    .products-grid{
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ================== ROOM HERO (SLIDER) ================== */
+
+.hero-section{
+    display: flex;
+    align-items: center;
+    padding: 40px 20px;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.text-content{
+    width: 40%;
+}
+
+.image-slider{
+    width: 60%;
+}
+
+/* Tablet */
+@media (max-width: 992px){
+    .hero-section{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .text-content{
+        width: 100%;
+    }
+
+    .image-slider{
+        width: 100%;
+        justify-content: center;
+        display: flex;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px){
+    .main-slide{
+        width: 90%;
+    }
+    .side-slide{
+        display: none;
+    }
+}
+
+/* ================== GALLERY ================== */
+
+.gallery-grid{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+}
+
+@media (max-width: 992px){
+    .gallery-grid{
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 768px){
+    .gallery-grid{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px){
+    .gallery-grid{
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ================== FOOTER ================== */
+
+.footer-inner{
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+@media (max-width: 880px){
+    .footer-inner{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 560px){
+    .footer-inner{
+        grid-template-columns: 1fr;
+    }
+}
